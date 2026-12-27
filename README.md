@@ -14,3 +14,14 @@ This was an authorized, non-destructive assessment of an ISP-provided home route
 - Keep detailed evidence private; coordinate disclosure with the vendor before publishing further details.
 
 This summary does not establish that other vulnerabilities are absent. It records only the high-level outcome of the assessment.
+
+
+ ## Disclaimer
+This repository is for educational and defensive security purposes only.
+
+Unauthorized access to third-party devices is strictly forbidden.
+
+You are solely responsible for how you use this tool.
+
+I do not encourage illegal activity, intrusion, or unauthorized access.
+
